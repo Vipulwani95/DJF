@@ -106632,7 +106632,7 @@ l=b2
 A.cP().$1("[EOM] Script URL: "+A.k(l))
 A.cP().$1("[EOM] Payload: "+B.al.Dl(m,null))
 k=A.cK(l)
-b1=A.a2(["Content-Type","application/json","Accept","application/json"],b0,b0)
+b1=A.a2(["Content-Type","text/plain;charset=utf-8"],b0,b0)
 s=7
 return A.p(A.lz(k,B.al.Dl(m,null),b1),$async$tf)
 case 7:j=c6
